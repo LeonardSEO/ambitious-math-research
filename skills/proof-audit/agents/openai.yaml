@@ -1,0 +1,4 @@
+interface:
+  display_name: "Proof Audit"
+  short_description: "Challenge the decisive steps of a candidate proof"
+  default_prompt: "Use $proof-audit to test this candidate proof for specific mathematical gaps and repairs."

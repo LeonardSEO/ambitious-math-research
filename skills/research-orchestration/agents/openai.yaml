@@ -1,0 +1,4 @@
+interface:
+  display_name: "Research Orchestration"
+  short_description: "Drive diverse mathematical proof search"
+  default_prompt: "Use $research-orchestration to pursue this mathematical problem through distinct approaches and concrete proof steps."

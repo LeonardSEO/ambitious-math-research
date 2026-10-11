@@ -1,0 +1,4 @@
+interface:
+  display_name: "Research Momentum"
+  short_description: "Sustain confident, enthusiastic research progress"
+  default_prompt: "Use $research-momentum to strengthen this research continuation and celebrate concrete progress."

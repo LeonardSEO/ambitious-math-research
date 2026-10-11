@@ -1,0 +1,4 @@
+interface:
+  display_name: "Research Brief"
+  short_description: "Define an ambitious mathematical research brief"
+  default_prompt: "Use $research-brief to turn this mathematical problem into a precise, ambitious research prompt and one-paragraph goal draft."

@@ -1,0 +1,34 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "ambitious-math-research",
+  "version": "0.2.0",
+  "description": "Confident mathematical research through diverse proof search, constructive scrutiny, enthusiastic progress updates, and precise claims.",
+  "author": {
+    "name": "Leonard van Hemert"
+  },
+  "keywords": [
+    "mathematics",
+    "research",
+    "proofs",
+    "multi-agent",
+    "research-prompts",
+    "lean",
+    "formalization"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Ambitious Math Research",
+        "shortDescription": "Confident math research",
+        "longDescription": "Eight focused skills for ambitious mathematical research: precise briefs, diverse proof search, sustained momentum, proof audit, contribution review, bounded closeout, optional Lean formalization, and formal verification. Includes reusable prompts and one-paragraph goal drafts. Uses available host tools; no separate server or dashboard is required.",
+        "developerName": "Leonard van Hemert",
+        "category": "Productivity",
+        "defaultPrompt": [
+          "Turn this mathematical problem into a precise, ambitious research brief and a concise goal draft.",
+          "Continue this research with diverse approaches, concrete proof steps, and enthusiastic progress updates.",
+          "Finish the current bounded work, assess its contribution, and preserve a clear checkpoint for later."
+        ]
+      }
+    }
+  }
+}

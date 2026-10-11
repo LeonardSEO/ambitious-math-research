@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="480" viewBox="0 0 1440 480" role="img" aria-labelledby="title desc">
+<title id="title">Ambitious Math Research</title>
+<desc id="desc">Eight focused skills. Explore boldly. Prove precisely. Build on progress.</desc>
+<defs>
+  <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#081224"/><stop offset="1" stop-color="#142e46"/></linearGradient>
+  <radialGradient id="glow"><stop stop-color="#38bdf8" stop-opacity=".22"/><stop offset="1" stop-color="#38bdf8" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#7dd3fc" stroke-opacity=".07"/></pattern>
+</defs>
+<rect width="1440" height="480" rx="24" fill="url(#bg)"/>
+<rect width="1440" height="480" rx="24" fill="url(#grid)"/>
+<circle cx="1180" cy="235" r="330" fill="url(#glow)"/>
+<g transform="translate(945 54)" fill="none" stroke-linecap="round">
+  <path d="M36 276C96 102 136 320 190 178S300 74 338 170 390 226 416 68" stroke="#38bdf8" stroke-width="3" opacity=".8"/>
+  <path d="M36 308C94 222 146 192 190 178S328 174 416 68" stroke="#fbbf24" stroke-width="2" opacity=".65"/>
+  <path d="M12 320H430M70 344V24" stroke="#94a3b8" opacity=".3"/>
+  <path d="M112 92L190 178 278 98 354 260 416 68M112 92L354 260" stroke="#7dd3fc" opacity=".2"/>
+  <g fill="#081224" stroke="#7dd3fc" stroke-width="3"><circle cx="112" cy="92" r="7"/><circle cx="190" cy="178" r="10"/><circle cx="278" cy="98" r="7"/><circle cx="354" cy="260" r="7"/></g>
+  <circle cx="416" cy="68" r="9" fill="#fbbf24" stroke="#fbbf24"/>
+</g>
+<rect x="72" y="65" width="242" height="32" rx="16" fill="#38bdf8" fill-opacity=".12" stroke="#38bdf8" stroke-opacity=".4"/>
+<g font-family="Arial">
+  <text x="90" y="87" fill="#7dd3fc" font-size="13" font-weight="700" letter-spacing="2">EIGHT FOCUSED SKILLS</text>
+  <text x="72" y="176" fill="#f8fafc" font-size="60" font-weight="750" letter-spacing="-2">Ambitious</text>
+  <text x="72" y="246" fill="#f8fafc" font-size="60" font-weight="750" letter-spacing="-2">Math Research</text>
+  <text x="74" y="307" fill="#cbd5e1" font-size="23">Explore boldly. Prove precisely. Build on progress.</text>
+  <text x="74" y="399" fill="#94a3b8" font-size="15" letter-spacing="1">DIVERSE PROOF SEARCH</text>
+  <circle cx="298" cy="394" r="3" fill="#fbbf24"/>
+  <text x="318" y="399" fill="#94a3b8" font-size="15" letter-spacing="1">OPTIONAL LEAN</text>
+  <circle cx="488" cy="394" r="3" fill="#fbbf24"/>
+  <text x="508" y="399" fill="#94a3b8" font-size="15" letter-spacing="1">LEONARD VAN HEMERT</text>
+</g>
+</svg>

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Lean Verification"
+  short_description: "Check Lean statements, dependencies, and proof evidence"
+  default_prompt: "Use $lean-verification to assess whether this Lean proof establishes the intended theorem without unfinished dependencies."

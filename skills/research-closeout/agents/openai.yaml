@@ -1,0 +1,4 @@
+interface:
+  display_name: "Research Closeout"
+  short_description: "Finish current work and preserve a clear checkpoint"
+  default_prompt: "Use $research-closeout to finish the current bounded work, prepare its handoff, and pause further research."

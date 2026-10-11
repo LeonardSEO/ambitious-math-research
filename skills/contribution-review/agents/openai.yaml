@@ -1,0 +1,4 @@
+interface:
+  display_name: "Contribution Review"
+  short_description: "Compare proved results with prior mathematics"
+  default_prompt: "Use $contribution-review to compare this theorem with the closest prior results and assess its contribution."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Lean Formalization"
+  short_description: "Translate exact mathematical arguments into Lean"
+  default_prompt: "Use $lean-formalization to formalize this exact theorem and proof in the existing Lean project."
