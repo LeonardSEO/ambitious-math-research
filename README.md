@@ -6,7 +6,7 @@
 
 [![Validate plugin](https://github.com/LeonardSEO/ambitious-math-research/actions/workflows/validate.yml/badge.svg)](https://github.com/LeonardSEO/ambitious-math-research/actions/workflows/validate.yml)
 [![Latest release](https://img.shields.io/github/v/release/LeonardSEO/ambitious-math-research)](https://github.com/LeonardSEO/ambitious-math-research/releases/latest)
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-blue.svg)](LICENSE)
 [![Skills: 8](https://img.shields.io/badge/skills-8-38bdf8)](skills)
 [![Lean: optional](https://img.shields.io/badge/Lean-optional-fbbf24)](references/lean-assurance.md)
 
@@ -156,4 +156,4 @@ GitHub Actions runs the package checks and tests on pushes and pull requests. Th
 
 ## Credits and license
 
-Original instructions and design by **Leonard van Hemert**, released under the [MIT license](LICENSE). Conceptual influences and optional upstream tools are credited in [sources](references/sources.md). No complete external skills or server implementations are bundled. This is an independent project, without an OpenAI or Lean endorsement.
+Original instructions and design by **Leonard van Hemert**, released under the [MITNC-1.0 license](LICENSE). Conceptual influences and optional upstream tools are credited in [sources](references/sources.md). No complete external skills or server implementations are bundled. This is an independent project, without an OpenAI or Lean endorsement.
